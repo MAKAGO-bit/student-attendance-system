@@ -1,0 +1,5 @@
+{
+  "name": "Student Attendance Tracking System",
+  "description": "A web-based platform for teachers to manage student attendance for their classes. Teachers can create classes, add students, take attendance, and view reports. The application is built with React and TypeScript, featuring a modern and responsive user interface.",
+  "requestFramePermissions": []
+}
