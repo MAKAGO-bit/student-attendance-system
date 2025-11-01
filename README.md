@@ -1,20 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎓 Student Attendance Tracking System
 
-# Run and deploy your AI Studio app
+A modern **React + TypeScript + Vite** web application that allows teachers to manage classes, mark attendance, and generate student attendance reports.  
+It uses **localStorage** for data persistence (no external database needed) and can be easily deployed to **Vercel** for public access.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/11JyVR6pS_i-Nd_nsvqut5eozrIeJ2ep7
+## 🚀 Features
 
-## Run Locally
+### 👩‍🏫 Teacher Module
+- Register and log in securely (simple hashed passwords)
+- Add, view, and delete classes
+- Manage class settings such as expected lessons
+- View class completion percentage and summary reports
 
-**Prerequisites:**  Node.js
+### 🧑‍🎓 Student Management
+- Add, edit, or remove students from a class
+- View student details and attendance history
+- Automatically calculates attendance percentage
 
+### 🗓️ Attendance Management
+- Mark attendance for all students (with lesson topic, date, and time)
+- Automatically increments `lessonsHeld` and updates completion %
+- Export class attendance records to **CSV**
+- Print attendance reports directly from the browser
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 🧾 Reporting
+- Class-wise and student-wise attendance summaries
+- Printable reports with clean layout and print-optimized styles
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|--------|-------------|
+| Frontend | **React + TypeScript + Vite** |
+| Styling | **Tailwind CSS** |
+| Persistence | **localStorage (Mock Database)** |
+| Unique IDs | **uuid** |
+| Build Tool | **Vite** |
+| Hosting | **Vercel** (recommended) |
+
+---
+
+## ⚙️ Installation & Running Locally
+
+### 1️⃣ Clone or Download
+If downloaded as ZIP, extract it to a folder, e.g.
